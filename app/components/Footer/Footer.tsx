@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <div className="space-y-3">
           <h3 className="text-lg font-semibold">Contact Us</h3>
-          <p className="text-sm text-gray-600">105 Milton Avenue, London, E6 1BN, United Kingdom</p>
+          <p className="text-sm text-gray-600">70 Spencer Road, Ilford, IG3 8PP, United Kingdom</p>
           <p className="text-sm text-gray-600">rmahevish3110@gmail.com</p>
           <p className="text-sm text-gray-600">Contact : +44 7405641442</p>
         </div>

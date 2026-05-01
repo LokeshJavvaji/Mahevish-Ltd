@@ -49,7 +49,7 @@ export default function ContactUs() {
                 <div className="flex flex-col space-y-3 text-gray-600">
                   <div className="flex items-center space-x-2">
                     <MapPin className="w-5 h-5 text-primary" />
-                    <span>105 Milton Avenue,London,E6 1BN,UNITED KINGDOM</span>
+                    <span>70 Spencer Road, Ilford, IG3 8PP, United Kingdom</span>
                   </div>
                   <div className="flex items-center space-x-2">
                     <Phone className="w-5 h-5 text-primary" />
@@ -100,7 +100,7 @@ export default function ContactUs() {
         <div className="w-full h-84 rounded-lg overflow-hidden shadow-md">
           <iframe
             className="w-full h-full"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2481.621202893118!2d0.04421817527618188!3d51.53850720843212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a7b52ba7f36f%3A0x104bf6ac0d1546d1!2s105%20Milton%20Ave%2C%20London%20E6%201BN%2C%20UK!5e0!3m2!1sen!2sin!4v1758639768788!5m2!1sen!2sin"
+            src="https://maps.google.com/maps?q=70+Spencer+Road+Ilford+IG3+8PP&output=embed"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           ></iframe>
